@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark-only palette. -->
+    <color name="sf_bg">#0F1115</color>
+    <color name="sf_surface">#171A21</color>
+    <color name="sf_surface_high">#1F242E</color>
+    <color name="sf_outline">#2A2F3A</color>
+    <color name="sf_text_primary">#E7EAF1</color>
+    <color name="sf_text_secondary">#9AA3B2</color>
+    <color name="sf_accent">#5BA8FF</color>
+    <color name="sf_accent_dim">#1E3247</color>
+    <color name="sf_on_accent">#0B1320</color>
+    <color name="sf_success">#4ADE80</color>
+    <color name="sf_warning">#F59E0B</color>
+    <color name="sf_danger">#F87171</color>
+</resources>

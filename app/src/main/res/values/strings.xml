@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SMS Forwarder</string>
+    <string name="app_subtitle">Forward incoming SMS via SIM or ntfy</string>
+
+    <string name="section_status">Status</string>
+    <string name="section_sms">SMS forwarding</string>
+    <string name="section_ntfy">ntfy forwarding</string>
+    <string name="section_config">Current config</string>
+
+    <string name="service_running_title">SMS Forwarder</string>
+    <string name="service_running_text">Forwarding is active.</string>
+
+    <string name="forwarding_enabled">Enable forwarding</string>
+    <string name="forward_via_sms">Forward via SMS</string>
+    <string name="forward_via_ntfy">Forward via ntfy</string>
+
+    <string name="destination_numbers_hint">Destination phone number(s)</string>
+    <string name="destination_numbers_help">One per line, or separated by commas / semicolons. Each gets a copy of every incoming SMS.</string>
+
+    <string name="ntfy_url_hint">ntfy URL (e.g. https://ntfy.example.com/topic)</string>
+    <string name="ntfy_token_hint">ntfy access token (optional)</string>
+
+    <string name="save">Save</string>
+    <string name="grant_permissions">SMS permissions</string>
+    <string name="ignore_battery">Battery exemption</string>
+
+    <string name="perms_granted">SMS permissions granted</string>
+    <string name="perms_missing">SMS permissions missing — tap below</string>
+</resources>

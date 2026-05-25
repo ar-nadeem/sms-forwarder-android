@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SmsForwarder" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/sf_bg</item>
+        <item name="colorPrimary">@color/sf_accent</item>
+        <item name="colorOnPrimary">@color/sf_on_accent</item>
+        <item name="colorPrimaryContainer">@color/sf_accent_dim</item>
+        <item name="colorOnPrimaryContainer">@color/sf_accent</item>
+        <item name="colorSurface">@color/sf_surface</item>
+        <item name="colorOnSurface">@color/sf_text_primary</item>
+        <item name="colorSurfaceVariant">@color/sf_surface_high</item>
+        <item name="colorOnSurfaceVariant">@color/sf_text_secondary</item>
+        <item name="colorOutline">@color/sf_outline</item>
+        <item name="android:statusBarColor">@color/sf_bg</item>
+        <item name="android:navigationBarColor">@color/sf_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="SfCard" parent="Widget.Material3.CardView.Filled">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="cardBackgroundColor">@color/sf_surface</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/sf_outline</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="contentPadding">16dp</item>
+        <item name="android:layout_marginBottom">12dp</item>
+    </style>
+
+    <style name="SfSectionTitle" parent="">
+        <item name="android:textColor">@color/sf_text_primary</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.08</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:paddingBottom">10dp</item>
+    </style>
+
+    <style name="SfLabel" parent="">
+        <item name="android:textColor">@color/sf_text_secondary</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="SfValue" parent="">
+        <item name="android:textColor">@color/sf_text_primary</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">monospace</item>
+    </style>
+</resources>
